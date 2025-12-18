@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+    <link rel="stylesheet" href="FormularioT.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<body>
+    <div class="contenedor">
+       <div class="Titulo">
+       <h1 class="animate__animated animate__fadeInDown">TAREA 3 DE COMPUTACIÓN 2</h1>
+       <h1 class="animate__animated animate__fadeInDownBig">Universidad Autónoma de la Ciudad de México</h1> 
+       <h1 class="animate__animated animate__fadeInUp">Llenado de Formulario</h1>
+       </div>   
+       <div>
+        <form action="contenido-formulario">
+            <div class="sección1">
+                <h2 class="datos personales"><i class="fa-solid fa-user"></i>Datos personales</h2>
+                <hr>
+                
+                <div class="campo-form">
+                    <label for="nombre">Nombre Completo
+                    <span class="requerido">*</span>
+                    </label>
+                    <input type="text" required placeholder="Ej: Juan Pérez García">
+                </div>
+                
+                <div class="campo-form">
+                    <label for="email">Correo electrónico
+                    <span class="requerido">*</span>
+                    </label>
+                    <input type="email" required placeholder="Ej: nombre.apellido@estudiantxs.uacm.edu.mx">
+                </div>
+                
+                <div class="campo-form">
+                    <label for="numero-telefono">Numero de Teléfono
+                    <span class="requerido">*</span>
+                    </label>
+                    <input type="tel" required placeholder="+55 0000 0000">
+                </div>
+                
+                <div class="campo-form">
+                    <label for="carrera">Carrera/Programa Académico
+                    <span class="requerido">*</span>
+                    </label>
+                    <select id="carrera" name="carrera" required>
+                        <option value=""> Lic. en Nutrición</option>
+                        <option value="">Ingeniería en Sistemas electrónicos y Telecomunicaciones</option>
+                        <option value="">Ingeniería en Sistemas electrónicos e Industriales</option>
+                        <option value=""> Ingeniería en Computación</option>
+                        <option value="">Modelación matemática</option>
+                        <option value="">Ingeniería en Software</option>
+                        <option value=""> Lic. en Derecho</option>
+                    </select>
+                </div>
+            </div>
+            
+            <div class="sección1">
+                <h2><i class="fa-solid fa-user-graduate"></i>Cursos de Extensión Universitaria</h2>
+                <p style="margin-bottom: 20px; color: #666;">Selecciona los cursos de tu interés</p>
+                <hr>
+                <div class="sección">
+                    <input type="checkbox"> 
+                    <label for="curso1" class="tarjeta">🌎
+                    <span>Idiomas <br> (Inglés, Portugües, Francés) </span>
+                    </label>
+                </div>
+            
+            
+                <div class="sección">
+                    <input type="checkbox">
+                    <label for="curso2" class="tarjeta">🖥️
+                    <span>Programación y Desarrollo Web</span>
+                </label>
+                </div>
+            
+                <div class="sección">
+                    <input type="checkbox">
+                    <label for="curso3" class="tarjeta">⚕️
+                    <span>Enfermeria en Salud Pública</span>
+                </label>
+                </div>
+
+                <div class="sección">
+                    <input type="checkbox">
+                    <label for="curso4" class="tarjeta"> 🎭
+                    <span>Emprendimiento e innovación</span>    
+                </label>
+                </div>
+            
+                <div class="sección">
+                    <input type="checkbox">
+                    <label for="curso5" class="tarjeta"> 🤖
+                    <span>Inteligencia Artificial (IA) y Robótica</span>    
+                    </label>
+                </div>
+
+                <div class="sección">
+                    <input type="checkbox">
+                    <label for="curso6" class="tarjeta"> ⚾
+                    <span>Nutrición Deportiva (Práctica y teórica)</span>    
+                    </label>
+                </div>
+            </div>
+            <div class="sección1">
+                <h2>
+                <span class="icono-seccion">📝</span>
+                Información Adicional
+                </h2>
+                <div class="campo-formulario">
+                <label for="comentarios">Comentarios o Expectativas (Opcional)</label>
+                <textarea id="comentarios" placeholder="Cuentanos que esperas aprender en estos cursos..."></textarea>
+                </div>
+            </div>
+            <button type="submit" class="boton-enviar">~Enviar Formulario~</button>
+        </form>
+    </div>
+</body>
+</html>

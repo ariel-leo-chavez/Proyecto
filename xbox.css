@@ -1,0 +1,143 @@
+body{
+    background-image: url(https://wallpaperaccess.com/full/3809787.png);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+.titulo{
+    flex: 1;
+    flex-direction: row;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+    gap: 10px;
+}
+.xc{
+    text-align: center;
+    justify-content: center;
+    background-color: rgb(150, 224, 40);
+    border-radius: 25px;
+    padding: 30px;
+}
+h1{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: white;
+}
+.imag{
+    background-color: rgb(150, 224, 40);
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+}
+#xbox-clasica{
+    width: 130px;
+    height: auto;
+    padding: 10px;
+    align-items: center;
+}
+
+.into{
+    background-color: rgb(255, 176, 30);
+    padding: 10px;
+    border-radius: 30px;
+    border: 5px solid rgb(203, 132, 0);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: white;
+    padding: 30px;
+}
+
+#p1{
+    background-color: rgb(0, 0, 182);
+    border-radius: 30px;
+    padding: 10px;
+    border: 5px solid blue;
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 30px;
+}   
+#p2{
+    background-color: rgb(191, 0, 0);
+    border-radius: 30px;
+    padding: 10px;
+    border: 5px solid rgb(255, 21, 0);
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 30px;
+} 
+#p3{
+    background-color: rgb(0, 160, 32);
+    border-radius: 30px;
+    padding: 10px;
+    border: 5px solid rgb(0, 255, 17);
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 30px;
+}
+
+.boton{
+    padding: 20px;
+    border: 5px solid greenyellow;
+    border-radius: 15px;
+    background-color: white;
+  font-family: "Bitcount Prop Single", system-ui;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+  font-variation-settings:
+    "slnt" 0,
+    "CRSV" 0.5,
+    "ELSH" 0,
+    "ELXP" 0;
+    transition: all 0.3s ease ;
+    margin: 30px;
+}
+.boton:hover{
+  transform: translateX(-3px);
+  background-color: #00a621;
+  color: white;
+  box-shadow: 0px 0px 5px;
+  border: 8px solid greenyellow;
+}
+a{
+    text-decoration: none;
+}
+.text1{
+    display: flex;
+    flex-direction: row;
+    flex: 1;
+    gap: 50px;
+    padding: 50px;
+}
+.text2{
+    display: flex;
+    flex-direction: row-reverse;
+    flex: 1;
+    gap: 50px;
+}
+#juego{
+    width: 150px;
+    height: auto;
+
+}
+#windows{
+    width: 80px;
+    height: auto;
+    margin: auto;
+    background-color: gray;
+    padding: 20px;
+    border: 5px solid rgb(83, 82, 82);
+    border-radius: 25px;
+    transition: all 0.3s ease;
+}
+#windows:hover{
+    transform: translateY(-5px);
+    background-color: gold;
+    border: 5px solid rgb(130, 98, 19);
+}
+.links{
+    display: flex;
+    flex-direction: row;
+    flex: 1;
+    gap: 60px;
+}
